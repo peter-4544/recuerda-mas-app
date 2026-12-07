@@ -9,15 +9,15 @@
 Aplicación móvil para organizar tus pendientes por áreas de vida
 y recibir recordatorios justo a tiempo.
 
-[![Versión](https://img.shields.io/badge/versión-v1.0.0-F47C62?style=for-the-badge)](https://github.com/Peter54-WW/recuerda-mas-app/releases/latest)
+[![Versión](https://img.shields.io/badge/versión-v1.0.0-F47C62?style=for-the-badge)](https://github.com/peter-4544/recuerda-mas-app/releases/latest)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-1B7F7F?style=for-the-badge&logo=android&logoColor=white)](#requisitos)
 [![Flutter](https://img.shields.io/badge/Flutter-Dart-0F2238?style=for-the-badge&logo=flutter&logoColor=white)](#tecnologías)
 
-## [⬇️ DESCARGAR APK PARA ANDROID](https://github.com/Peter54-WW/recuerda-mas-app/releases/latest)
+## [⬇️ DESCARGAR APK PARA ANDROID](https://github.com/peter-4544/recuerda-mas-app/releases/latest)
 
 **Descarga gratuita desde la sección oficial de Releases.**
 
-[🌐 Ver la página de la aplicación](https://peter54-ww.github.io/recuerda-mas-app/)
+[🌐 Ver la página de la aplicación](https://peter-4544.github.io/recuerda-mas-app/)
 
 </div>
 
@@ -55,7 +55,7 @@ Los avisos suenan aunque la aplicación esté cerrada y respetan el horario sin 
 
 ## Cómo instalar la aplicación
 
-1. Abre la página de la [versión más reciente](https://github.com/Peter54-WW/recuerda-mas-app/releases/latest).
+1. Abre la página de la [versión más reciente](https://github.com/peter-4544/recuerda-mas-app/releases/latest).
 2. En **Assets**, descarga el archivo con extensión `.apk`.
 3. Abre el archivo desde la carpeta **Descargas** de tu teléfono.
 4. Si Android lo solicita, autoriza la instalación de aplicaciones desde esa fuente.
@@ -83,8 +83,8 @@ Los avisos suenan aunque la aplicación esté cerrada y respetan el horario sin 
 
 ## Descarga
 
-- [Descargar la versión más reciente](https://github.com/Peter54-WW/recuerda-mas-app/releases/latest)
-- [Consultar todas las versiones](https://github.com/Peter54-WW/recuerda-mas-app/releases)
+- [Descargar la versión más reciente](https://github.com/peter-4544/recuerda-mas-app/releases/latest)
+- [Consultar todas las versiones](https://github.com/peter-4544/recuerda-mas-app/releases)
 
 ## Privacidad
 
