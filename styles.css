@@ -1,0 +1,163 @@
+:root {
+  --marino: #0F2238;
+  --marino-2: #1A3350;
+  --coral: #F47C62;
+  --coral-2: #E5654A;
+  --ambar: #F2B33D;
+  --verde: #1B7F7F;
+  --fondo: #F7F8F1;
+  --superficie: #FFFFFF;
+  --texto: #1E2B3A;
+  --suave: #5C6B7C;
+  --borde: #E3E9F0;
+  --radio: 20px;
+  --sombra: 0 18px 50px rgba(15, 34, 56, .12);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+  line-height: 1.6;
+}
+img { max-width: 100%; display: block; }
+h1, h2, h3 { color: var(--marino); line-height: 1.12; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.4rem, 5.5vw, 4rem); font-weight: 800; letter-spacing: -.02em; }
+h1 em { font-style: normal; color: var(--coral); }
+h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 800; letter-spacing: -.01em; }
+h3 { font-size: 1.1rem; font-weight: 700; }
+p { margin: 0 0 1em; }
+code { background: var(--borde); border-radius: 6px; padding: .05em .35em; font-size: .92em; }
+
+/* Encabezado */
+.encabezado {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 14px clamp(16px, 5vw, 64px);
+  background: rgba(247, 248, 241, .88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--borde);
+}
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--marino); font-weight: 800; font-size: 1.1rem; }
+.marca img { border-radius: 12px; }
+.encabezado nav { display: flex; gap: 26px; }
+.encabezado nav a { color: var(--suave); text-decoration: none; font-weight: 600; }
+.encabezado nav a:hover { color: var(--marino); }
+
+/* Botones */
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  background: var(--coral); color: #fff; text-decoration: none; font-weight: 700;
+  padding: 15px 26px; border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(244, 124, 98, .35);
+  transition: transform .15s ease, background .15s ease;
+}
+.boton:hover { background: var(--coral-2); transform: translateY(-2px); }
+.boton-chico { padding: 10px 18px; font-size: .92rem; box-shadow: none; }
+.boton-claro { background: #fff; color: var(--marino); box-shadow: none; }
+.boton-claro:hover { background: var(--ambar); }
+.enlace { color: var(--marino); font-weight: 700; text-decoration: none; }
+.enlace:hover { color: var(--coral); }
+
+section { padding: clamp(56px, 8vw, 100px) clamp(16px, 5vw, 64px); }
+.etiqueta, .seccion-etiqueta {
+  display: inline-block; font-size: .78rem; font-weight: 800; letter-spacing: .12em;
+  color: var(--verde); margin-bottom: 14px; text-transform: uppercase;
+}
+.etiqueta { background: #E2F0EF; padding: 6px 12px; border-radius: 999px; letter-spacing: .04em; text-transform: none; }
+
+/* Portada */
+.portada { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; max-width: 1200px; margin: 0 auto; }
+.portada-texto > p { font-size: 1.15rem; color: var(--suave); max-width: 520px; }
+.portada-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin: 28px 0; }
+.sellos { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; padding: 0; margin: 0; color: var(--suave); font-weight: 600; font-size: .95rem; }
+.portada-visual { position: relative; min-height: 420px; display: grid; place-items: center; }
+.halo { position: absolute; width: 360px; height: 360px; border-radius: 50%; background: radial-gradient(circle, #FDE3DC 0%, #FFF4DC 45%, transparent 70%); }
+.portada-logo { position: relative; width: 300px; border-radius: 64px; box-shadow: var(--sombra); background: #fff; }
+.tarjeta-flotante {
+  position: absolute; background: #fff; border-radius: 16px; padding: 14px 18px;
+  box-shadow: var(--sombra); display: grid; gap: 4px; font-size: .9rem; min-width: 210px;
+}
+.tarjeta-flotante strong { color: var(--marino); }
+.tarjeta-flotante span { color: var(--suave); }
+.tarjeta-aviso { top: 34px; left: -6px; border-left: 5px solid var(--coral); }
+.tarjeta-avance { bottom: 30px; right: -6px; }
+.barra { display: block; height: 8px; border-radius: 4px; background: #CBD6E2; overflow: hidden; }
+.barra span { display: block; height: 100%; background: var(--verde); }
+
+/* Propósito */
+.proposito { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; background: var(--marino); color: #C9D5E3; }
+.proposito h2 { color: #fff; }
+.proposito p { font-size: 1.15rem; }
+
+/* Funciones */
+.seccion-titulo { text-align: center; max-width: 720px; margin: 0 auto 44px; }
+.funciones { max-width: 1200px; margin: 0 auto; }
+.rejilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.rejilla article { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 26px; transition: transform .15s ease, box-shadow .15s ease; }
+.rejilla article:hover { transform: translateY(-4px); box-shadow: var(--sombra); }
+.rejilla p { color: var(--suave); margin: 0; }
+.icono {
+  display: grid; place-items: center; width: 50px; height: 50px; margin-bottom: 16px;
+  border-radius: 14px; font-size: 1.5rem;
+  background: color-mix(in srgb, var(--c) 16%, white);
+}
+
+/* Avisos */
+.avisos { background: linear-gradient(135deg, var(--marino) 0%, var(--marino-2) 100%); color: #C9D5E3; }
+.seccion-titulo.claro h2 { color: #fff; }
+.seccion-titulo.claro .seccion-etiqueta { color: var(--ambar); }
+.lista-avisos { list-style: none; padding: 0; margin: 0 auto; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.lista-avisos li { display: flex; gap: 16px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); border-radius: var(--radio); padding: 22px; }
+.lista-avisos li > span { font-size: 1.6rem; }
+.lista-avisos strong { color: #fff; display: block; margin-bottom: 4px; }
+.lista-avisos p { margin: 0; }
+.nota-avisos { text-align: center; margin: 30px auto 0; color: var(--ambar); font-weight: 600; }
+
+/* Instalación */
+.instalacion { display: grid; grid-template-columns: 1.4fr .8fr; gap: 24px; max-width: 1200px; margin: 0 auto; align-items: start; }
+.tarjeta-instalacion, .ficha { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: clamp(24px, 4vw, 40px); }
+.tarjeta-instalacion ol { list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 18px; }
+.tarjeta-instalacion li { display: flex; gap: 16px; align-items: flex-start; }
+.tarjeta-instalacion li > span { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--coral); color: #fff; font-weight: 800; }
+.tarjeta-instalacion li p { margin: 2px 0 0; color: var(--suave); }
+.aviso-seguridad { margin: 20px 0 0; font-size: .9rem; color: var(--suave); background: #FFF4DC; border-radius: 12px; padding: 12px 14px; }
+.ficha { text-align: center; }
+.ficha img { width: 120px; margin: 0 auto 16px; border-radius: 28px; box-shadow: var(--sombra); }
+.ficha p { color: var(--suave); }
+.chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.chips span { background: #E2F0EF; color: var(--verde); font-weight: 700; font-size: .85rem; padding: 6px 12px; border-radius: 999px; }
+
+/* Equipo y cierre */
+.equipo { text-align: center; max-width: 760px; margin: 0 auto; }
+.equipo p { color: var(--suave); font-size: 1.05rem; }
+.cierre {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+  margin: 0 clamp(16px, 5vw, 64px) 60px; border-radius: 28px;
+  background: linear-gradient(120deg, var(--coral) 0%, #F59A6B 100%);
+}
+.cierre h2 { color: #fff; margin: 0; }
+.cierre .seccion-etiqueta { color: var(--marino); }
+
+footer { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 24px clamp(16px, 5vw, 64px); border-top: 1px solid var(--borde); color: var(--suave); }
+footer p { margin: 0; }
+footer .marca img { border-radius: 10px; }
+
+/* Teléfono */
+@media (max-width: 860px) {
+  .encabezado nav { display: none; }
+  .portada, .proposito, .instalacion { grid-template-columns: 1fr; }
+  .portada-visual { min-height: 360px; order: -1; }
+  .portada-logo { width: 220px; border-radius: 48px; }
+  .halo { width: 280px; height: 280px; }
+  .tarjeta-aviso { left: 0; top: 10px; }
+  .tarjeta-avance { right: 0; bottom: 6px; }
+  .rejilla, .lista-avisos { grid-template-columns: 1fr; }
+}
+@media (max-width: 420px) {
+  .boton-chico { padding: 9px 12px; font-size: .85rem; }
+  .tarjeta-flotante { min-width: 0; font-size: .82rem; padding: 10px 12px; }
+}
